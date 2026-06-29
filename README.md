@@ -32,3 +32,4 @@ Tongyi().invoke("What NFL team won the Super Bowl in the year Justin Bieber was 
 
 
 # 2.prompt template
+让用户的Input变得更加结构化更加全面，从而增加output的准确性和全面性
