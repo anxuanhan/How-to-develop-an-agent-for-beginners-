@@ -33,3 +33,23 @@ Tongyi().invoke("What NFL team won the Super Bowl in the year Justin Bieber was 
 
 # 2.prompt template
 让用户的Input变得更加结构化更加全面，从而增加output的准确性和全面性
+
+# 3.输出格式化
+主要是为了方便后续储存为数据库中
+
+# 链式调用
+prompt | model | output
+
+# 流式输出
+逐字生成答案
+
+# 记忆系统
+记住上一次的对话
+conversation buffer memory
+conversation buffer window memory 按照轮数保存记忆
+coversation token buffer memory  按照最大token数保存记忆
+conversation Summary buffer memory 近期对话保存（根据token数），之前的信息总结保存关键记录并保存记忆，实现动态平衡
+
+# 文本嵌入
+把单子句子段落转换成向量
+
